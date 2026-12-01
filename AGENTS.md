@@ -6,8 +6,8 @@ Orientation for AI coding agents working in **lolay/triage-action**.
 
 A composite GitHub Action (bash + `action.yml`) that installs the
 [`triage`](https://github.com/lolay/triage) CLI from release assets and runs a
-profile in CI. It lives as a nested child of
-[`lolay/triage-workspace`](https://github.com/lolay/triage-workspace).
+profile in CI. It is a standalone repo; the CLI it wraps lives in
+[`lolay/triage`](https://github.com/lolay/triage).
 
 ## Canonical contract
 
